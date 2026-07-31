@@ -1,16 +1,15 @@
-## Hi there 👋
+# Open-source infrastructure, analytics and deployment tooling
 
-<!--
-**smashthings/smashthings** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build and maintain open-source tools for containerised infrastructure,
+application deployment and content engineering.
 
-Here are some ideas to get you started:
+Creator of [Truly Analytics](https://trulydigital.net/products/truly-analytics/) -
+a privacy-preserving analytics recovery, first-party attribution and network
+intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My public Docker images have accumulated more than 50k pulls from docker hub.
+
+- [Truly Analytics](https://trulydigital.net/products/truly-analytics/)
+- [Truly Digital open-source projects](https://trulydigital.net/tools/)
+- [Docker Hub](https://hub.docker.com/u/smasherofallthings)
+- [Personal Portfolio & Awards](https://southall.solutions)
