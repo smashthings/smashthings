@@ -3,17 +3,17 @@
 I build and maintain open-source tools for containerised infrastructure,
 application deployment and content engineering.
 
-Creator of [Truly Analytics](https://trulydigital.net/products/truly-analytics/) -
-a privacy-preserving analytics recovery, first-party attribution and network
-intelligence.
+Director of [Truly Digital](https://trulydigital.net/) - the only analytics
+consultancy that can provide your true, actual web analytics. We rebuilt
+Google Analytics and scanned the internet so that you know which organisation
+visited, whether they were a bot or not and manage their consent.
 
-Also Creator of [SkySiege](https://skysiege.net/) - instant cloud visibility for
-security, financial and operational concerns.
+Also Creator of [Herculean](https://herculean.chat/) - the hyper productive
+AI enabled personal task management service.
 
 My public Docker images have accumulated more than 50k pulls from docker hub.
 
-- [Truly Analytics](https://trulydigital.net/products/truly-analytics/)
-- [SkySiege](https://skysiege.net/)
-- [Truly Digital open-source projects](https://trulydigital.net/tools/)
-- [Docker Hub](https://hub.docker.com/u/smasherofallthings)
+- [Truly Digital](https://trulydigital.net/)
+- [Herculean](https://herculean.chat/)
+- [Open Source Docker](https://hub.docker.com/u/smasherofallthings)
 - [Personal Portfolio & Awards](https://southall.solutions)
